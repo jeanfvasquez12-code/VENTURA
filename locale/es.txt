@@ -1,0 +1,21 @@
+#: locale=es
+
+## Hotspot
+
+### Texto
+HotspotPanoramaOverlayTextImage_42AD5A92_4C5D_7F9B_41CE_A5DD144D9B67.text = PROYECTO VENTURA
+
+## Media
+
+### Imágen
+imlevel_42BF8D62_4C43_FABB_41C7_87410B3ECDEF.url = media/panorama_40D3CD91_4C47_7599_41C2_2785AE1E157D_HS_nngqb5sx_es.webp
+
+### Título
+panorama_40D3CD91_4C47_7599_41C2_2785AE1E157D.label = IMG_5375.JPG
+
+## Tour
+
+### Descripción
+
+### Título
+tour.name = Sin Título 1
